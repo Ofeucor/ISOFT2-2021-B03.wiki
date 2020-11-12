@@ -1,2 +1,22 @@
-# Acta 22 de Octubre de 2020
-> **url**
+### Acta 22 de Octubre de 2020
+>  **url:** https://drive.google.com/file/d/1VZOeVrilCo8G-MZ3mlzyX2fF5q1RDpuY/view?usp=sharing
+
+> **Asistentes:**
+* Andrés González Díaz
+* David Gutierrez Mariblanca
+* Javier Alvarez Paramo
+* Juan Muñoz Calvo
+* Sergio Martín-Delgado Gutiérrez
+* Julio Molina Díaz
+
+
+### Acta 30 de Octubre de 2020
+>  **url:** https://drive.google.com/file/d/1qjqwWZaWI0IaeT7QIUe_Q0CdtkOMba_H/view?usp=sharing
+
+> **Asistentes:**
+* Andrés González Díaz
+* David Gutierrez Mariblanca
+* Javier Alvarez Paramo
+* Juan Muñoz Calvo
+* Sergio Martín-Delgado Gutiérrez
+* Julio Molina Díaz
