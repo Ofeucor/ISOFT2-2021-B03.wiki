@@ -21,4 +21,4 @@ Este proyecto tiene como principal objetivo generar los siguientes entregables:
 *	Documento de Aceptación de Pruebas`
 *	Manual de Usuario`
 
-Todo este proyecto se ve sustentado por la idea de optimizar la idea de negocio y agilizar las actividades típicas sectores, consiguiendo beneficios y reducir coste y tiempo. Se tomará como medida de existo del proyecto siempre y cuando el proyecto cumpla con los objetivos mostrados a lo largo de este y próximos entregables.
+Todo este proyecto se ve sustentado por la idea de optimizar la idea de negocio y agilizar las actividades típicas del sector, consiguiendo beneficios y reducir coste y tiempo. Se tomará como medida de existo del proyecto siempre y cuando el proyecto cumpla con los objetivos mostrados a lo largo de este y próximos entregables.
