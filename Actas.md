@@ -20,3 +20,14 @@
 * Juan Muñoz Calvo
 * Sergio Martín-Delgado Gutiérrez
 * Julio Molina Díaz
+
+### Acta 22 de Noviembre de 2020
+>  **url:** 
+
+> **Asistentes:**
+* Andrés González Díaz
+* David Gutierrez Mariblanca
+* Javier Alvarez Paramo
+* Juan Muñoz Calvo
+* Sergio Martín-Delgado Gutiérrez
+* Julio Molina Díaz
