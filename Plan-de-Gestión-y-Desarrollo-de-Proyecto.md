@@ -1,3 +1,14 @@
+| Proyecto        | Cadenas de Cafetería de la ESI |
+| ------------- |------------------------:| 
+| Fecha de Preparación      | 24 de Octubre del 2020 | 
+| Cliente      | Ismael Caballero Muñoz-Reja | 
+| | Andres Carretero Sosa | 
+| Patrocinadores Principales| Ismael Caballero Muñoz-Reja | 
+| | Andres Carretero Sosa |
+| Coordinador de Proyecto | Andrés González Díaz | 
+
+[Plan de Gestión y Desarrollo del Proyecto.pdf](https://drive.google.com/file/d/1crtLOaqTa6iVaDxwQNSor0KTyQDp28L1/view?usp=sharing)
+
 El EDT generado subdivide el trabajo del proyecto en porciones de trabajo más pequeñas y fáciles de manejar de forma que, en el primer nivel podemos encontrar las entregas e hitos principales cuya terminación supone el desarrollo completo del proyecto, en el siguiente se recogen una serie de sub entregas con origen en la descomposición y simplificación de las 
 
 *	Gestión del Proyecto
