@@ -22,7 +22,7 @@
 * Julio Molina Díaz
 
 ### Acta 22 de Noviembre de 2020
->  **url:** 
+>  **url:** https://drive.google.com/file/d/1P7Lt778tgvxZueIz25KLa2bUXf38w6on/view?usp=sharing
 
 > **Asistentes:**
 * Andrés González Díaz
