@@ -7,7 +7,7 @@
 | | Andres Carretero Sosa |
 | Coordinador de Proyecto | Andrés González Díaz | 
 
-[Acta de contitucion Completa.pdf](https://drive.google.com/file/d/1MB59y0FXB0ah7ek9KgdseWJrm6bTqqpg/view?usp=sharing)
+[Acta de Constitución completa.pdf](https://drive.google.com/file/d/1MB59y0FXB0ah7ek9KgdseWJrm6bTqqpg/view?usp=sharing)
 
 
 El proyecto consiste en el desarrollo e implementación de un sistema para la automatización y gestión de una cadena de restaurantes. El sistema estará compuesto por un componente software adaptable a múltiples plataformas. El software se centrará en el proceso de reservas, la gestión de pedidos a cada mesa y la cantidad de ingredientes en el almacén.
