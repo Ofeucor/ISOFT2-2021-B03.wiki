@@ -7,7 +7,7 @@
 | | Andres Carretero Sosa |
 | Coordinador de Proyecto | Andrés González Díaz | 
 
-[Plan de Gestión y Desarrollo del Proyecto.pdf](https://drive.google.com/file/d/1crtLOaqTa6iVaDxwQNSor0KTyQDp28L1/view?usp=sharing)
+[Plan de Gestión y Desarrollo del Proyecto.pdf](https://drive.google.com/file/d/1ah9Tp8Sw-8GyczQ91LgDny-adHEBsHuS/view?usp=sharing)
 
 El EDT generado subdivide el trabajo del proyecto en porciones de trabajo más pequeñas y fáciles de manejar de forma que, en el primer nivel podemos encontrar las entregas e hitos principales cuya terminación supone el desarrollo completo del proyecto, en el siguiente se recogen una serie de sub entregas con origen en la descomposición y simplificación de las 
 
