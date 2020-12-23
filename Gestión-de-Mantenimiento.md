@@ -1,3 +1,6 @@
+Este proyecto ha sido sometido a un estricto mantenimiento. Para ello se ha realizado el mantenimiento unitario; es decir, un mantenimiento por cada
+iteración. Los enlaces a los archivos donde se explican se añaden a continuación:
+
 # Iteración 1 (Modulo ReservaMesas)
 Enlace a la carpeta con la documentación:
 
