@@ -15,8 +15,8 @@ El EDT generado subdivide el trabajo del proyecto en porciones de trabajo más p
 	  * Gestión de riesgos
 	  * Gestión de reuniones
 *	Capacitación
-          * Capacitación del equipo
-          * Capacitación de las instalaciones
+	  * Capacitación del equipo
+	  * Capacitación de las instalaciones
 *	Requisitos
 	* Especificación de los requisitos
 	* Análisis de los requisitos
