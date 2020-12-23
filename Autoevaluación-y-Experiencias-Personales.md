@@ -25,7 +25,7 @@ Quiero destacar la labor de Andrés como coordinador, que ha dedicado sus horas 
 
 Como curiosidad, me ha sorprendido, la cantidad de reuniones que hemos hecho y como todos sacábamos tiempo hasta de donde no había para quedar y ponernos al día haciendo ese acta mítico, las noches eran nuestro aliado, y no lo digo yo, lo dice el reloj que marcan las 3:15 AM. Y decir que la última vez que revisé horas de conversación entre Discord y MicrosoftTeams sumé unas 47 horas juntos y fue hace unas semanas. 
 
-Con esto me despido, gracias a Ismael por hacernos unos buenos espartanos... Au! Au!
+Con esto me despido, gracias a Ismael por hacernos unos buenos espartanos... Au! Au! Au!
 
 ### Juan Muñoz Calvo ###
 ### Sergio Martin-Delgado Gutiérrez ###
