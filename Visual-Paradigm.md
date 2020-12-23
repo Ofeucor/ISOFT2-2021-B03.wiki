@@ -1,4 +1,4 @@
-## VISUAL PARADIGM ##
+# **VISUAL PARADIGM**
 
 Para llevar a cabo todo el desarrollo y diseño del proyecto hemos empleado la herramienta Visual Paradigm. 
 
