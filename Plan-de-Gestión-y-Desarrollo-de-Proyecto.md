@@ -35,17 +35,3 @@ El EDT generado subdivide el trabajo del proyecto en porciones de trabajo más p
 	* Validación del producto con los patrocinadores
 
 
-Acorde con el Plan de Gestión del Alcance, los tiempos definidos para cada fase del proyecto son:
-
--	Gestión del proyecto: 15 días naturales, 11 de ellos laborales.
-          Del 1 de junio de 2020 a 15 de junio de 2020.
--	Capacitación: 9 días naturales, 7 de ellos laborales.
-Del 16 de junio de 2020 a 24 de junio de 2020.
--	Requisitos: 2 días naturales, 2 de ellos laborales. 
-          Del 25 de junio de 2020 al 26 de junio de 2020.
--	Análisis y diseño: 16 días naturales, 12 de ellos laborales.
-                    Del 29 de junio de 2020 al 14 de julio de 2020.
--	Construcción del sistema: 23 días naturales, 17 de ellos laborales. 
-          Del 15 de julio de 2020 a 6 de agosto de 2020.
--	Pruebas: 12 días naturales, 8 de ellos laborales.
-          Del 7 de agosto de 2020 al 18 de agosto de 2020.
