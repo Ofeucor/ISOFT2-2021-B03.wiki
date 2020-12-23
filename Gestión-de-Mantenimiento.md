@@ -16,6 +16,6 @@ https://drive.google.com/drive/folders/1vQIXxv9SgwjiSarCj0PLnPwknWy3Sv-B?usp=sha
 
 
 # Archivos HTML
-Enlace a la carpeta con el zip que contiene los html generados:
+Enlace a la carpeta con el zip que contiene los html generados; estos son los que contienen los informes generados:
 
 https://drive.google.com/drive/folders/15BvJeqetxE02Rw91or6QAZ3xbbN-hZTA?usp=sharing
