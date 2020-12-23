@@ -55,7 +55,7 @@
 * Julio Molina Díaz
 
 ### Acta 11 de Diciembre de 2020
->  **urlPENDIENTE DE SUBIR ARCHIVO:** https://drive.google.com/file/d/1ETN6ZzrXE_J2-zdXfVFEErtxMv1nQD-I/view?usp=sharing
+>  **url:** https://drive.google.com/file/d/1u2UB-8A1rG-bA9d3u8asYKhZi7CXUMwu/view?usp=sharing
 
 > **Asistentes:**
 * Andrés González Díaz
@@ -64,3 +64,5 @@
 * Juan Muñoz Calvo
 * Sergio Martín-Delgado Gutiérrez
 * Julio Molina Díaz
+
+Se ha de mencionar que a estas sesiones organizadas, se le han adicionado una cantidad ingente de horas durante las últimas semanas, debido a diversos problemas reflejados en la planificación y que no quedan reflejadas en actas por causa de que eran resultado de las ganas y la motivación del grupo para reunirse y trabajar. Todo esto se puede ver reflejado en algunas de las autoevaluaciones expresadas por mis compañeros.
