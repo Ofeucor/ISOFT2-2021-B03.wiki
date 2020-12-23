@@ -39,3 +39,10 @@ En cuanto al trabajo en sí, nos ha faltado tiempo. No se si ha sido nuestra cul
 Un saludo, Juan M.
 
 ### Sergio Martin-Delgado Gutiérrez ###
+
+Mucha tiempo, nuevos conceptos, aprendizaje autodidacta, caos, incertidumbre, errores, trabajo en equipo, amigos... son algunas de las palabras con las que definiría esta práctica a falta de rematar algunos detalles y entregarla. Comenzamos sin tener ni idea de Maven, JUnit, habiendo trabajado poco con GitHub y con muchas dudas de como sacaríamos esto adelante, desde el principio se veía que iba a ser una práctica que nos llevase muchos tiempo. Como bien dijo Ismael en repetidas ocasiones, en estas prácticas, al principio te encuentras perdido pero llega un momento, un instante, en el que ves todo más claro, te empiezan a cuadrar las cosas y tu cabeza empieza a estructurar ideas y, así fue. He visto más en profundidad el potencial de github (ramas, issues, wiki...) y lo importante que es estructurar bien un proyecto, dividiendo el trabajo y coordinando a todos los componentes.
+
+Me gustaría dar las gracias a todo el equipo, por haber sacado tiempo de donde no había como bien ha dicho Javier y sacar este trabajo adelante, cada uno a ayudado más en alguna parte y al final, entre todos, se ha conseguido. Soy consciente de que desde el principio se podían haber hecho las cosas bastante mejor, muchos quebraderos de cabeza, limpiezas de código en las ramas, errores de compilazión, problemas con el pom... pero me llevo una muy buena esperiencia donde se han aprendido conceptos nuevos y una nueva visión de las cosas más orientada a una empresa. Gracias en especial a Andres por haber coordinado este equipo, sin él, algunas tareas se nos habrían hecho muy cuesta arriba.
+
+En resumen, pese a todos los problemas que nos han surgido, me llevo una muy buena experiencia y nuevos conceptos que, sin duda, serán de gran ayuda en el futuro. Intentarlo, fallar, aprender de los errores y volver a intentarlo hasta que salga.
+
