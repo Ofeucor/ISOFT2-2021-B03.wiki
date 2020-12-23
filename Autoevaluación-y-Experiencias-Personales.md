@@ -28,4 +28,14 @@ Como curiosidad, me ha sorprendido, la cantidad de reuniones que hemos hecho y c
 Con esto me despido, gracias a Ismael por hacernos unos buenos espartanos... Au! Au! Au!
 
 ### Juan Muñoz Calvo ###
+La parte mala de ser un tardón es que me quedo sin nuevas ideas para este apartado. No es algo malo y es que es la prueba de la buena conexión que hemos tenido ya que todos pensamos más o menos lo mismo. Al principio todo una montaña que escalar. Github, no entendíamos nada. Poco a poco lo empezábamos a comprender ya que lo utilizábamos también en otras asignaturas. Obstáculo superado, ¿el siguiente? MAVEN. Este ya nos costó más, y como bien ha dicho Javi, muchos commits de github de "Limpieza" son "La hemos liado". Entender lo que realmente son los módulos, para qué se utilizan, las dependencias entre ellos... no es moco de pavo para nadie. Creerme que cuando os digo que parece que estáis haciendo ya el testing apunto de terminarlo, y veis que los módulos están mal formados y tenéis que volver prácticamente a generar el código del visual, es muy pero que muy angustiante.
+
+Destacar la participación, interés, labor de... De todos. De Andrés por ser el motor del grupo (y esto es un hecho) de Javi y Sergio por ser la pareja que se pone ha hacer algo y siempre lo saca, a David por mostrar interés desde el minuto 1 y hacerse dueño del Visual y a Julio por estar siempre ahí, es que ninguna ha fallado el tío, todos los días echando las horas que haga falta y ayudando siempre con lo que podía.
+
+Ya que Ismael y yo compartimos sangre extremeña, y todo el mundo sabe que Extremadura es tierra de los maravillosos refranes que le gustan a Ismael, resumiré la practica con: Lo que no mata engorda o más bien, pase lo que pase, siempre, de todo se aprende. No se si tiene sentido lo que estoy diciendo.
+
+En cuanto al trabajo en sí, nos ha faltado tiempo. No se si ha sido nuestra culpa y hemos ido muy despacio al principio, o que el trabajo realmente es largo... Lo que si me llevo son todos los aprendizajes y el bueno rollo que siempre ha habido.
+
+Un saludo, Juan M.
+
 ### Sergio Martin-Delgado Gutiérrez ###
