@@ -1,1 +1,0 @@
-Enlace a la carpeta con la documentación del mantenimiento: [https://drive.google.com/drive/folders/1D2tA8A0jwc3Z7xRp5ms7zp-gZCqb8gvc?usp=sharing](https://drive.google.com/drive/folders/1D2tA8A0jwc3Z7xRp5ms7zp-gZCqb8gvc?usp=sharing)
