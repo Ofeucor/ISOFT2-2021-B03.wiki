@@ -12,7 +12,7 @@
 El EDT generado subdivide el trabajo del proyecto en porciones de trabajo más pequeñas y fáciles de manejar de forma que, en el primer nivel podemos encontrar las entregas e hitos principales cuya terminación supone el desarrollo completo del proyecto, en el siguiente se recogen una serie de sub entregas con origen en la descomposición y simplificación de las 
 
 *	Gestión del Proyecto
-          * Gestión de riesgos
+	  * Gestión de riesgos
 	  * Gestión de reuniones
 *	Capacitación
           * Capacitación del equipo
