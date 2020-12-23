@@ -5,7 +5,7 @@ Cuando comenzaron las prácticas de este año sentí miedo, ya que se tratan muc
 
 Uno de los problemas más gordos que hemos tenido y que nos costo lo suyo corregirlo fue las dependencias en bucle entre módulos, estuvimos varios días y tras varios errores conseguimos hacerlo funcionar.
 
-En cuanto al trabajo en equipo ha sido bueno a veces nos ha faltado una mayor organización, pero bueno para ser la primera vez estoy satisfecho; la mayoría de nosotros nos conocíamos, pero esto nos ha servido para llevarnos mejor, ayudarnos y conocer a gente nueva.
+En cuanto al trabajo en equipo ha sido bueno a veces nos ha faltado una mayor organización pero bueno, para ser la primera vez estoy satisfecho; la mayoría de nosotros nos conocíamos, pero esto nos ha servido para llevarnos mejor, ayudarnos y conocer a gente nueva.
 
 En general un trabajo duro, pero muy positivo en aprendizaje.
 
