@@ -12,7 +12,9 @@ Enlace a la pdf de la documentación:
 [PDF Modulo Pedidos Comandas](https://drive.google.com/file/d/17M9fS2e2xfEOWJo9cQTT2Y6INXVHNFb6/view?usp=sharing)
 
 ### Modulo Auxiliar
+Enlace a la pdf de la documentación:
 
+[PDF Modulo Auxiliar](https://drive.google.com/file/d/1voBUFt4WzZ7KKmwzUF7xxegHaOJlw4dP/view?usp=sharing)
 
 
 ### Archivos HTML
